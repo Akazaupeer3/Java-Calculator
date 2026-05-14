@@ -35,3 +35,18 @@ This project demonstrates GUI development in Java along with basic arithmetic op
 ---
 
 ## 📂 Project Structure
+
+
+---
+
+## ▶️ How to Run
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Akazaupeer3/Java-Calculator.git
+
+### 2. Compile the Java code
+```bash
+javac src/App.java
+
+
